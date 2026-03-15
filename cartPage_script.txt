@@ -1,0 +1,4 @@
+class CartPage :
+	def testCase_01_cart():
+
+	def testCase_02_cart():
