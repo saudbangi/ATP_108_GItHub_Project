@@ -2,3 +2,5 @@ class HomePage :
 	def HP_testCase_01():
 
 	def HP_testCase02():
+	
+	def HP_testCase_03():
